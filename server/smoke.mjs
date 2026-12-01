@@ -261,6 +261,8 @@ async function httpRules(A) {
   const allowed = 'https://cyancity.github.io';
   let r = await getBoard(A, '', { headers: { origin: allowed } });
   check('允许的 origin 回 ACAO 和 Vary', r.h.get('access-control-allow-origin') === allowed && /\bOrigin\b/.test(r.h.get('vary') ?? ''));
+  r = await getBoard(A, '', { headers: { origin: 'https://king001gg.github.io' } });
+  check('新站点的 origin 也允许', r.h.get('access-control-allow-origin') === 'https://king001gg.github.io');
   r = await call(A, 'POST', '/v1/runs', { body: {}, headers: { origin: 'http://localhost:5188' } });
   check('本地开发端口的 origin 也允许', r.status === 200 && r.h.get('access-control-allow-origin') === 'http://localhost:5188');
   r = await getBoard(A, '', { headers: { origin: 'https://evil.example' } });

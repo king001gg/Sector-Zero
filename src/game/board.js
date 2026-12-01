@@ -3,7 +3,10 @@
 // 本机开发（localhost）报给本机起的服务，正式站点报给正式地址，互不串。别的域名（别人 fork 后自己部署的）默认不连，
 // 打包时用 VITE_BOARD_URL 指到自己的服务
 const LOCAL = /^(localhost|127\.0\.0\.1|\[::1\])$/.test(location.hostname);
-const HOSTED = { 'cyancity.github.io': 'https://arm.yolooo.cloud/dockzero' };
+const HOSTED = {
+  'cyancity.github.io': 'https://arm.yolooo.cloud/dockzero',
+  'king001gg.github.io': 'https://arm.yolooo.cloud/dockzero',
+};
 const API = (import.meta.env.VITE_BOARD_URL || (LOCAL ? 'http://localhost:8823' : HOSTED[location.hostname] || '')).replace(/\/+$/, '');
 const KEY = 'dockzero.board.pending.v1';
 const TIMEOUT_MS = 6000;

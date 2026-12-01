@@ -36,7 +36,7 @@
         "run",
         "preview",
         "--",
-        "--base=/yolo-mini-fps/",
+        "--base=/Sector-Zero/",
         "--port",
         "5185",
         "--strictPort"

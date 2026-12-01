@@ -87,7 +87,7 @@ node server/board.js
 | `PORT` | `8823` | |
 | `HOST` | `127.0.0.1` | 容器里是 `0.0.0.0` |
 | `DATA_DIR` | `server/data` | 放 `board.db` 和 `secret`；给相对路径时按当前目录解析 |
-| `ALLOW_ORIGINS` | `https://cyancity.github.io` 和本地 5183、5184、5185、5188 端口 | 逗号分隔 |
+| `ALLOW_ORIGINS` | `https://cyancity.github.io`、`https://king001gg.github.io` 和本地 5183、5184、5185、5188 端口 | 逗号分隔 |
 | `TRUST_PROXY` | 不开 | 设成 `1` 时客户端 IP 取 `X-Forwarded-For` 的最后一段 |
 | `BOARD_SECRET` | 不设 | 签 token 的密钥；不设时首次启动随机生成，存成数据目录下的 `secret`（权限 600），之后沿用 |
 | `RATE_ROUNDS`、`RATE_RUNS`、`RATE_GET` | 30、60、240 | 限流次数，只为测试和临时调整 |
@@ -106,7 +106,7 @@ node server/smoke.mjs
 
 服务器是 Oracle ARM（arm64），Caddy 已经在跑。
 
-1. 把仓库拉到服务器上（`git clone https://github.com/cyancity/yolo-mini-fps.git`，已有就 `git pull`），进入 `server/` 目录。
+1. 把仓库拉到服务器上（`git clone https://github.com/king001gg/Sector-Zero.git`，已有就 `git pull`），进入 `server/` 目录。
 2. 构建并启动：
 
    ```sh

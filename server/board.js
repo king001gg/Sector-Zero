@@ -6,7 +6,7 @@ import { dataDir, openStore } from './store.js';
 import { loadSecret, makeTokens } from './token.js';
 import { checkBoardQuery, checkRound } from './validate.js';
 
-const DEFAULT_ORIGINS = 'https://cyancity.github.io,http://localhost:5183,http://localhost:5184,http://localhost:5185,http://localhost:5188';
+const DEFAULT_ORIGINS = 'https://cyancity.github.io,https://king001gg.github.io,http://localhost:5183,http://localhost:5184,http://localhost:5185,http://localhost:5188';
 const MAX_BODY = 2048;
 const GRACE_MS = 5000;
 const HOUR = 3600 * 1000;
